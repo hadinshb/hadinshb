@@ -1,20 +1,30 @@
 # Hadi Sheikhbakloo
 
-**Senior Software Engineer · Backend & AI Systems · LLM Engineering**
+**Senior Software Engineer | Backend, Payments & AI Systems**
 
-10 years designing, building, and scaling backend systems across **EdTech**, **fintech/payments**, and **algorithmic trading** — focused on clean architecture, reliability, and production AI systems.
+10 years designing and building backend systems, payment integrations, and production AI-powered features. My work combines **backend engineering**, **financial systems**, and **practical LLM integration** — with an emphasis on reliability, maintainability, testability, and measurable outcomes.
 
 ### What I Work On
-- **Backend & Platform Engineering:** APIs, event-driven integrations, SSO, queues, caching, database performance, and automated testing.
-- **Production AI / LLM Systems:** Integrating LLMs into real products with structured outputs, guardrails, cost tracking, and systematic evaluations.
-- **Domain Depth:** Large-scale test-prep platforms (EdTech), multi-platform payment integrations (Stripe & e-commerce), and automated trading/risk systems.
+- **Backend & Distributed Systems** — API design, event-driven architecture, queues, caching, SSO, database optimization, and automated testing.
+- **Payments & Financial Systems** — E-commerce payment integrations, Stripe, checkout workflows, subscriptions, refunds, and algorithmic trading systems.
+- **AI & LLM Systems** — Production LLM integration, structured outputs, context engineering, guardrails, evaluation, cost monitoring, and agent workflows.
 
-### Current Projects
-- **CartProbe** *(in progress)* — Open-source AI checkout testing framework for e-commerce and payment flows.
-- **[cawcut](https://github.com/hadinshb/cawcut)** — Claude Code + MCP workflow toolkit for automated Final Cut Pro editing.
+### Selected Projects
+- **CartProbe** *(in progress)* — An open-source framework for testing e-commerce checkout and payment flows using AI-generated scenarios and deterministic verification.
+- **[cawcut](https://github.com/hadinshb/cawcut)** — A Claude Code + MCP workflow toolkit for automating video editing workflows in Final Cut Pro.
 
-### Stack
-`Python` · `PHP (Laravel / Symfony)` · `C#` · `PostgreSQL` · `MySQL` · `Redis` · `RabbitMQ` · `Docker` · `CI/CD` · `Playwright` · `MCP`
+### Background
+- 10 years of backend & software engineering experience.
+- Built production AI features and Stripe payment workflows for a production EdTech platform.
+- Built payment plugins for 8+ e-commerce platforms at payever (German fintech).
+- Built algorithmic trading and risk-management systems for Forex and gold markets.
+
+### Core Technologies
+- **Languages:** PHP, Python, C#, SQL
+- **Backend:** Laravel, Symfony, FastAPI, REST APIs
+- **Data & Infra:** PostgreSQL, MySQL, Redis, RabbitMQ, Docker, Linux
+- **AI & Automation:** LLM APIs, OpenAI-compatible providers, MCP, Playwright, GitHub Actions
 
 ### Connect
-[LinkedIn](https://www.linkedin.com/in/hadi-sheikhbakloo/) · Remote (`EN` · `TR` · `FA` · `AZ`)
+[LinkedIn](https://www.linkedin.com/in/hadi-sheikhbakloo/) · Open to remote opportunities
+**Languages:** English · Turkish · Persian · Azerbaijani
